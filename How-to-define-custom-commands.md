@@ -1,4 +1,4 @@
-#How to define my commands ?
+#How to define custom commands ?
 
 By default, MGR.CommandLineParser will look in every assembly in its own folder for every type that inherits `ICommand`.
 
