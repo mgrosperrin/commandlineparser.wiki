@@ -16,7 +16,3 @@ public interface ICommand
 
 MGR.CommandLineParser offers you a base implementation with the abstract class `CommandBase`. This class implements the `Arguments` property, add an `Help` option (to show the help for the requested command), and the core logic to display this help.
 By extending `CommandBase`, you simply have to define your options (as property), and override the abstract `ExecuteCommand` method.
-
-{code:c#}
-
-{code:c#}
