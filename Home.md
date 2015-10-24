@@ -4,3 +4,4 @@ You just have to defined your commands and MGR.CommandLineParser will parse the 
 With the default configuration, MGR.CommandLineParser will find your commands if there are defined in an assembly in the same folder that MGR.CommandLineParser.dll
 
 [How to define your custom commands ?](How-to-define-custom-commands)
+[How to customize the parser](How-to-customize-the-parser)
