@@ -3,4 +3,4 @@ The methods will used the `MGR.CommandLineParser.ICommandActivator` to create th
 
 There is two built-in implementation of this interface:
 * `MGR.CommandLineParser.BasicCommandActivator` (the default): this implementation will create the instance by using `System.Activator.CreateInstance` (so, the command should have a default parameterless constructor).
-* `MGR.CommandLineParser.ServiceResolverCommandActivator`: uses the dependency resolver to create the instance of the command (via the `IDependencyResolverScope.ResolveDependency` method, see [dependency resolver](The-dependency-resolver) for more info).
+* `MGR.CommandLineParser.DependencyResolverCommandActivator`: uses the dependency resolver to create the instance of the command (via the `IDependencyResolverScope.ResolveDependency` method, see [dependency resolver](The-dependency-resolver) for more info).
