@@ -3,4 +3,4 @@ To achieve that, MGR.CommandLineParser defines (and uses) `MGR.CommandLineParser
 
 To find which converter to use, the parser will look if an attribute `MGR.CommandLineParser.Command.ConverterAttribute` is applied to the property (`MGR.CommandLineParser.Command.ConverterKeyValueAttribute` for dictionary properties). If this is not the case, the parser will browse the collection of registred converters (see [dependency resolver](The-dependency-resolver)) if one can apply.
 
-The built-in converters can convert to these types : bool, byte, char, DateTime, decimal, double, Enum, Guid, Int16, Int32, Int64, single, string, TimeSpan, Uri.
+The built-in converters can convert to these types : `bool`, `byte`, `char`, `DateTime`, `decimal`, `DirectoryInfo`, `double`, `Enum`, `FileInfo`, `Guid`, `Int16`, `Int32`, `Int64`, `single`, `string`, `TimeSpan`, `Uri`.
